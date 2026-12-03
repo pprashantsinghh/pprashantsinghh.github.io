@@ -93,7 +93,7 @@
 </head>
 <body class="noc-grid font-sans antialiased selection:bg-cyan-500/30 selection:text-cyan-200">
 
-  <!-- Toast Notification Banner (Replaces alert) -->
+  <!-- Toast Notification Banner -->
   <div id="toast" class="fixed bottom-6 right-6 z-50 hidden transform transition-all duration-300 translate-y-4 opacity-0">
     <div class="flex items-center gap-3 rounded-xl border border-emerald-500/40 bg-slate-900/95 px-4 py-3 text-sm text-emerald-300 shadow-2xl backdrop-blur-md">
       <span class="flex h-2.5 w-2.5 rounded-full bg-emerald-400 animate-ping"></span>
@@ -102,15 +102,24 @@
   </div>
 
   <!-- Navigation Header -->
-  <header class="sticky top-0 z-40 border-b border-slate-800/80 bg-[#0a0f1c]/85 backdrop-blur-md">
+  <header class="sticky top-0 z-40 border-b border-slate-800/80 bg-[#0a0f1c]/90 backdrop-blur-md">
     <div class="mx-auto flex max-w-6xl items-center justify-between px-4 py-3.5 sm:px-6">
-      <a href="#top" class="flex items-center gap-2.5 group">
-        <div class="flex h-9 w-9 items-center justify-center rounded-lg border border-cyan-500/40 bg-cyan-500/10 text-cyan-400 font-mono font-bold text-sm group-hover:bg-cyan-500/20 transition">
-          PS
+      <!-- Upgraded Brand Logo Badge -->
+      <a href="#top" class="flex items-center gap-3 group">
+        <div class="relative flex h-10 w-10 items-center justify-center rounded-xl border border-cyan-400/50 bg-gradient-to-br from-cyan-500/20 via-slate-900 to-emerald-500/20 text-cyan-300 font-mono font-extrabold text-sm shadow-lg shadow-cyan-500/10 group-hover:border-cyan-400 group-hover:scale-105 transition">
+          <span>PS</span>
+          <span class="absolute -bottom-0.5 -right-0.5 flex h-2.5 w-2.5">
+            <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
+            <span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-emerald-400 border border-[#0a0f1c]"></span>
+          </span>
         </div>
         <div>
-          <span class="font-bold tracking-tight text-slate-100 block leading-none">Prashant Singh</span>
-          <span class="font-mono text-[11px] text-cyan-400">NOC // NET-ENG</span>
+          <span class="font-bold tracking-tight text-white text-base block leading-tight group-hover:text-cyan-300 transition">Prashant Singh</span>
+          <span class="font-mono text-[11px] tracking-wider text-cyan-400 flex items-center gap-1.5">
+            <span>NOC</span>
+            <span class="text-slate-600">//</span>
+            <span class="text-emerald-400">NET-ENG</span>
+          </span>
         </div>
       </a>
 
@@ -119,7 +128,7 @@
         <a href="#about" class="hover:text-cyan-400 transition">About</a>
         <a href="#experience" class="hover:text-cyan-400 transition">Experience</a>
         <a href="#skills" class="hover:text-cyan-400 transition">Skills Matrix</a>
-        <a href="#projects" class="hover:text-cyan-400 transition">Labs & Projects</a>
+        <a href="#projects" class="hover:text-cyan-400 transition">Labs &amp; Projects</a>
         <a href="#education" class="hover:text-cyan-400 transition">Training &amp; Edu</a>
         <a href="#contact" class="rounded-lg border border-cyan-500/40 bg-cyan-500/10 px-4 py-2 text-cyan-300 hover:bg-cyan-500/20 transition">Contact Me</a>
       </nav>
@@ -138,7 +147,7 @@
         <a href="#about" class="mobile-link py-1.5 hover:text-cyan-400">About</a>
         <a href="#experience" class="mobile-link py-1.5 hover:text-cyan-400">Experience</a>
         <a href="#skills" class="mobile-link py-1.5 hover:text-cyan-400">Skills Matrix</a>
-        <a href="#projects" class="mobile-link py-1.5 hover:text-cyan-400">Labs & Projects</a>
+        <a href="#projects" class="mobile-link py-1.5 hover:text-cyan-400">Labs &amp; Projects</a>
         <a href="#education" class="mobile-link py-1.5 hover:text-cyan-400">Training &amp; Edu</a>
         <a href="#contact" class="mobile-link rounded-lg bg-cyan-500/15 px-3 py-2 text-center text-cyan-300 border border-cyan-500/30">Contact Me</a>
       </div>
@@ -164,8 +173,8 @@
 
           <div class="space-y-3">
             <p class="font-mono text-sm text-cyan-400 flex items-center gap-2">
-              <svg class="h-4 w-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
-              Gurgaon, Haryana, India
+              <svg class="h-4 w-4 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+              Gurugram, Haryana (Delhi NCR), India
             </p>
             <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-white">
               Prashant <span class="bg-gradient-to-r from-cyan-400 to-emerald-400 bg-clip-text text-transparent">Singh</span>
@@ -176,7 +185,7 @@
           </div>
 
           <p class="text-slate-400 leading-relaxed max-w-2xl text-sm sm:text-base">
-            Hands-on Network Engineer with live carrier-grade NOC experience on <span class="text-slate-200 font-medium">160+ HFCL routers</span> in the BBNL BharatNet GPON network and practical <span class="text-slate-200 font-medium">CCNA (200-301) training on real Cisco routers &amp; switches</span> at Network Bulls. Experienced in Layer 1–3 fault isolation, SLA escalation, MOP execution, OSPF/BGP, and VLAN/trunking topologies.
+            Hands-on Network Engineer based in <span class="text-slate-200 font-medium">Gurugram, Haryana (Delhi NCR)</span> with live carrier-grade NOC experience on <span class="text-slate-200 font-medium">160+ HFCL routers</span> in the BBNL BharatNet GPON network and practical <span class="text-slate-200 font-medium">CCNA (200-301) training on real Cisco routers &amp; switches</span> at Network Bulls. Experienced in Layer 1–3 fault isolation, SLA escalation, MOP execution, OSPF/BGP, and VLAN/trunking topologies.
           </p>
 
           <!-- Quick Contact Pills -->
@@ -279,7 +288,7 @@
         </div>
 
         <p class="text-slate-300 leading-relaxed text-sm sm:text-base">
-          Network Engineer with hands-on production experience configuring and integrating <strong class="text-white">160+ HFCL carrier-grade routers</strong> and <strong class="text-white">Exicom devices</strong> in the <strong class="text-cyan-300">BBNL BharatNet project</strong>, backed by practical <strong class="text-white">CCNA (200-301) training on real Cisco hardware</strong> at Network Bulls. Experienced in executing Method of Procedure (MOP) configurations, SLA-driven 24x7 NOC monitoring, and Layer 1–3 fault isolation and escalation across enterprise routing, switching, network security, and multi-domain virtual labs.
+          Network Engineer based in <strong class="text-white">Gurugram, Haryana (Delhi NCR)</strong> with hands-on production experience configuring and integrating <strong class="text-white">160+ HFCL carrier-grade routers</strong> and <strong class="text-white">Exicom devices</strong> in the <strong class="text-cyan-300">BBNL BharatNet project</strong>, backed by practical <strong class="text-white">CCNA (200-301) training on real Cisco hardware</strong> at Network Bulls. Experienced in executing Method of Procedure (MOP) configurations, SLA-driven 24x7 NOC monitoring, and Layer 1–3 fault isolation and escalation across enterprise routing, switching, network security, and multi-domain virtual labs.
         </p>
       </div>
     </section>
@@ -358,7 +367,7 @@
                 </div>
                 <h3 class="text-xl font-bold text-white">Network Engineer (CCNA Training &amp; Real Device Practice)</h3>
                 <p class="text-emerald-400 font-medium text-sm sm:text-base">
-                  Network Bulls, Gurgaon
+                  Network Bulls, Gurugram (Delhi NCR)
                 </p>
               </div>
               <span class="font-mono text-xs sm:text-sm text-slate-300 bg-slate-800 border border-slate-700 rounded-lg px-3 py-1.5 self-start">
@@ -419,7 +428,7 @@
 
       <!-- Skills Grid -->
       <div id="skills-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
-        <!-- Populated cleanly via JS so filtering works seamlessly -->
+        <!-- Populated cleanly via JS -->
       </div>
     </section>
 
@@ -492,4 +501,547 @@
           <div>
             <div class="flex items-center justify-between mb-4">
               <span class="rounded-lg bg-cyan-500/10 border border-cyan-500/30 px-2.5 py-1 font-mono text-xs text-cyan-300">Security &amp; Access Control</span>
-              <svg class="h-5 w-5 text-slate-500 group-hover:text-cyan-400 transition" fill="none" stroke="
+              <svg class="h-5 w-5 text-slate-500 group-hover:text-cyan-400 transition" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"/></svg>
+            </div>
+            <h3 class="text-lg font-bold text-white group-hover:text-cyan-300 transition">
+              Enterprise Network Security Hardening Lab
+            </h3>
+            <p class="mt-3 text-sm text-slate-400 leading-relaxed">
+              Implemented standard and extended ACLs, switch Port Security, AAA authentication, and encrypted SSH-only management access to secure network infrastructure against unauthorized Layer 2 and Layer 3 access.
+            </p>
+          </div>
+
+          <div class="mt-6 pt-4 border-t border-slate-800/80">
+            <div class="flex flex-wrap gap-1.5 mb-4">
+              <span class="rounded bg-slate-800 px-2 py-0.5 font-mono text-[11px] text-slate-300">Extended ACLs</span>
+              <span class="rounded bg-slate-800 px-2 py-0.5 font-mono text-[11px] text-slate-300">Port Security</span>
+              <span class="rounded bg-slate-800 px-2 py-0.5 font-mono text-[11px] text-slate-300">AAA &amp; SSHv2</span>
+            </div>
+            <button onclick="openProjectModal('security')" class="w-full rounded-xl border border-cyan-500/40 bg-cyan-500/10 py-2.5 font-mono text-xs font-semibold text-cyan-300 hover:bg-cyan-500/20 transition">
+              Inspect Topology &amp; CLI &rarr;
+            </button>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- EDUCATION & TRAINING -->
+    <section id="education" class="py-12 reveal">
+      <div class="mb-8">
+        <span class="font-mono text-xs uppercase tracking-wider text-cyan-400">// 05. Practical Training &amp; Academics</span>
+        <h2 class="text-2xl sm:text-3xl font-bold text-white mt-1">Education &amp; Technical Training</h2>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <!-- Training Column -->
+        <div class="space-y-4">
+          <div class="rounded-2xl border border-cyan-500/30 bg-slate-900/70 p-6 flex items-start gap-4">
+            <div class="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-cyan-500/15 border border-cyan-500/40 text-cyan-400 font-mono font-bold">
+              CCNA
+            </div>
+            <div>
+              <span class="font-mono text-xs text-cyan-400">2026 • Practical Training (Real Devices)</span>
+              <h3 class="text-lg font-bold text-white">CCNA (200-301 Routing &amp; Switching) Training</h3>
+              <p class="text-sm text-slate-400 mt-0.5">Network Bulls, Gurugram (Delhi NCR) — Hands-on physical Cisco routers &amp; switches</p>
+            </div>
+          </div>
+
+          <div class="rounded-2xl border border-slate-800 bg-slate-900/70 p-6 flex items-start gap-4">
+            <div class="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-emerald-500/15 border border-emerald-500/40 text-emerald-400 font-mono font-bold text-xs">
+              CLOUD
+            </div>
+            <div>
+              <span class="font-mono text-xs text-emerald-400">Diploma</span>
+              <h3 class="text-lg font-bold text-white">Diploma in Cloud Computing</h3>
+              <p class="text-sm text-slate-400 mt-0.5">Jetking Infotrain Ltd.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Education & Languages Column -->
+        <div class="space-y-4">
+          <div class="rounded-2xl border border-slate-800 bg-slate-900/70 p-6 flex items-start gap-4">
+            <div class="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-slate-800 border border-slate-700 text-cyan-300 font-mono font-bold text-xs">
+              B.Sc
+            </div>
+            <div>
+              <span class="font-mono text-xs text-slate-400">2023 – 2026</span>
+              <h3 class="text-lg font-bold text-white">Bachelor of Science (B.Sc. in PCM)</h3>
+              <p class="text-sm text-slate-400 mt-0.5">Raja Mahendra Pratap Singh University</p>
+            </div>
+          </div>
+
+          <div class="rounded-2xl border border-slate-800 bg-slate-900/70 p-6 flex items-center justify-between">
+            <div>
+              <span class="font-mono text-xs text-slate-400">Communication</span>
+              <h3 class="text-base font-bold text-white mt-0.5">Languages Known</h3>
+            </div>
+            <div class="flex gap-2">
+              <span class="rounded-lg border border-cyan-500/30 bg-cyan-500/10 px-3 py-1.5 font-mono text-xs text-cyan-300">English</span>
+              <span class="rounded-lg border border-emerald-500/30 bg-emerald-500/10 px-3 py-1.5 font-mono text-xs text-emerald-300">Hindi</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- INTERACTIVE CONTACT & DIRECT EMAIL / WHATSAPP DELIVERY SECTION -->
+    <section id="contact" class="py-12 pb-20 reveal">
+      <div class="rounded-2xl border border-slate-800 bg-gradient-to-br from-slate-900/90 to-[#0d1528] p-6 sm:p-10 glow-cyan">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+          
+          <!-- Left Direct Contact & One-Click Copy -->
+          <div class="lg:col-span-5 space-y-6">
+            <div>
+              <span class="font-mono text-xs uppercase tracking-wider text-cyan-400">// 06. Establish Connection</span>
+              <h2 class="text-2xl sm:text-3xl font-bold text-white mt-1">Get In Touch</h2>
+              <p class="text-sm text-slate-400 mt-2 leading-relaxed">
+                Available for immediate joining in Gurugram, Noida &amp; Delhi NCR for L1/L2 NOC Engineer, Network Support Engineer, and Routing &amp; Switching roles (24x7 rotational shifts).
+              </p>
+            </div>
+
+            <div class="space-y-3">
+              <!-- Email Copy Card -->
+              <div class="flex items-center justify-between rounded-xl border border-slate-800 bg-slate-950/80 p-3.5">
+                <div class="min-w-0 pr-2">
+                  <div class="font-mono text-[11px] text-slate-400">Email Address</div>
+                  <div class="font-mono text-xs sm:text-sm text-slate-200 truncate">prashant15032005@gmail.com</div>
+                </div>
+                <button onclick="copyText('prashant15032005@gmail.com', 'Email address')" class="shrink-0 rounded-lg border border-cyan-500/40 bg-cyan-500/10 px-3 py-2 font-mono text-xs text-cyan-300 hover:bg-cyan-500/20 transition">
+                  Copy
+                </button>
+              </div>
+
+              <!-- Phone Copy Card -->
+              <div class="flex items-center justify-between rounded-xl border border-slate-800 bg-slate-950/80 p-3.5">
+                <div>
+                  <div class="font-mono text-[11px] text-slate-400">Phone / WhatsApp</div>
+                  <div class="font-mono text-xs sm:text-sm text-slate-200">+91-7409381475</div>
+                </div>
+                <button onclick="copyText('+91-7409381475', 'Phone number')" class="shrink-0 rounded-lg border border-emerald-500/40 bg-emerald-500/10 px-3 py-2 font-mono text-xs text-emerald-300 hover:bg-emerald-500/20 transition">
+                  Copy
+                </button>
+              </div>
+
+              <!-- LinkedIn Link Card -->
+              <a href="https://linkedin.com/in/prashant-singh-1471593a8" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between rounded-xl border border-slate-800 bg-slate-950/80 p-3.5 hover:border-cyan-500/40 transition group">
+                <div class="min-w-0 pr-2">
+                  <div class="font-mono text-[11px] text-slate-400">LinkedIn</div>
+                  <div class="font-mono text-xs sm:text-sm text-cyan-300 truncate group-hover:underline">linkedin.com/in/prashant-singh-1471593a8</div>
+                </div>
+                <span class="shrink-0 rounded-lg border border-slate-700 bg-slate-900 px-3 py-2 font-mono text-xs text-slate-300 group-hover:text-cyan-300">
+                  Open &nearr;
+                </span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Right Contact Message Form (Delivers straight to Email & WhatsApp) -->
+          <div class="lg:col-span-7">
+            <form id="contact-form" class="space-y-4 rounded-xl border border-slate-800/90 bg-slate-950/60 p-5 sm:p-6">
+              <div class="flex flex-wrap items-center justify-between gap-2 font-mono text-xs text-slate-400 border-b border-slate-800 pb-2.5">
+                <span>&gt; send_message --to="prashant15032005@gmail.com"</span>
+                <span class="text-emerald-400">● Direct Email &amp; WhatsApp Ready</span>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="sender-name" class="block font-mono text-xs text-slate-300 mb-1.5">Your Name / Recruiter</label>
+                  <input id="sender-name" type="text" required placeholder="e.g., Hiring Manager" class="w-full rounded-xl border border-slate-800 bg-slate-900/90 px-3.5 py-2.5 text-sm text-white placeholder-slate-500 focus:border-cyan-500 focus:outline-none" />
+                </div>
+                <div>
+                  <label for="sender-email" class="block font-mono text-xs text-slate-300 mb-1.5">Your Email</label>
+                  <input id="sender-email" type="email" required placeholder="name@company.com" class="w-full rounded-xl border border-slate-800 bg-slate-900/90 px-3.5 py-2.5 text-sm text-white placeholder-slate-500 focus:border-cyan-500 focus:outline-none" />
+                </div>
+              </div>
+
+              <div>
+                <label for="sender-subject" class="block font-mono text-xs text-slate-300 mb-1.5">Role / Subject</label>
+                <input id="sender-subject" type="text" required placeholder="e.g., L1/L2 NOC Engineer Opportunity" class="w-full rounded-xl border border-slate-800 bg-slate-900/90 px-3.5 py-2.5 text-sm text-white placeholder-slate-500 focus:border-cyan-500 focus:outline-none" />
+              </div>
+
+              <div>
+                <label for="sender-message" class="block font-mono text-xs text-slate-300 mb-1.5">Message</label>
+                <textarea id="sender-message" rows="4" required placeholder="Share interview details, shift timings, or job description..." class="w-full rounded-xl border border-slate-800 bg-slate-900/90 px-3.5 py-2.5 text-sm text-white placeholder-slate-500 focus:border-cyan-500 focus:outline-none"></textarea>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-1">
+                <button type="submit" class="w-full rounded-xl bg-gradient-to-r from-cyan-500 to-emerald-500 py-3 px-4 text-sm font-bold text-slate-950 shadow-lg shadow-cyan-500/20 hover:opacity-95 transition">
+                  Send via Email &rarr;
+                </button>
+                <button type="button" onclick="sendViaWhatsApp()" class="w-full rounded-xl border border-emerald-500/40 bg-emerald-500/15 py-3 px-4 text-sm font-bold text-emerald-300 hover:bg-emerald-500/25 transition">
+                  Send via WhatsApp &nearr;
+                </button>
+              </div>
+              <p class="font-mono text-[11px] text-slate-500">
+                * Clicking "Send via Email" opens your mail client pre-addressed to <span class="text-slate-300">prashant15032005@gmail.com</span> with all details filled in.
+              </p>
+            </form>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="border-t border-slate-800/80 bg-[#070b14] py-6">
+    <div class="mx-auto flex max-w-6xl flex-col sm:flex-row items-center justify-between gap-4 px-4 sm:px-6 text-xs text-slate-500 font-mono">
+      <div>&copy; 2026 Prashant Singh. All links UP &amp; Operational.</div>
+      <div>Gurugram, Haryana (Delhi NCR), India • Real-Device CCNA Lab Trained</div>
+    </div>
+  </footer>
+
+  <!-- INTERACTIVE LAB TOPOLOGY & CLI MODAL -->
+  <div id="project-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-950/80 p-4 backdrop-blur-sm">
+    <div class="relative w-full max-w-3xl max-h-[90vh] overflow-y-auto rounded-2xl border border-cyan-500/40 bg-[#0d1323] p-6 sm:p-8 shadow-2xl">
+      <div class="flex items-start justify-between gap-4 border-b border-slate-800 pb-4">
+        <div>
+          <span id="modal-badge" class="rounded bg-cyan-500/15 px-2.5 py-0.5 font-mono text-xs text-cyan-300 border border-cyan-500/30">Lab Topology</span>
+          <h3 id="modal-title" class="text-xl font-bold text-white mt-2">Project Title</h3>
+        </div>
+        <button onclick="closeProjectModal()" aria-label="Close modal" class="rounded-lg border border-slate-700 bg-slate-900 p-2 text-slate-400 hover:text-white">
+          <svg class="h-5 w-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
+        </button>
+      </div>
+
+      <div class="mt-5 space-y-5">
+        <!-- SVG Topology Diagram Container -->
+        <div id="modal-topology" class="rounded-xl border border-slate-800 bg-slate-950/90 p-4 flex items-center justify-center overflow-x-auto">
+          <!-- Dynamic SVG injected via JS -->
+        </div>
+
+        <!-- Engineering Breakdown -->
+        <div>
+          <h4 class="font-mono text-xs uppercase tracking-wider text-cyan-400 mb-2">Architecture &amp; Troubleshooting Highlights</h4>
+          <p id="modal-desc" class="text-sm text-slate-300 leading-relaxed"></p>
+        </div>
+
+        <!-- CLI Configuration / Verification Snippet -->
+        <div>
+          <div class="flex items-center justify-between mb-1.5">
+            <span class="font-mono text-xs text-emerald-400">Cisco IOS / Lab Verification Snippet</span>
+            <button id="modal-copy-cli" class="font-mono text-xs text-cyan-400 hover:underline">Copy CLI</button>
+          </div>
+          <pre id="modal-cli" class="overflow-x-auto rounded-xl border border-slate-800 bg-slate-950 p-4 font-mono text-xs text-slate-200 leading-relaxed"></pre>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // Mobile Menu Toggle
+    const mobileBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    mobileBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+    document.querySelectorAll('.mobile-link').forEach(link => {
+      link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+    });
+
+    // Toast Notification Helper
+    let toastTimeout;
+    function showToast(message) {
+      const toast = document.getElementById('toast');
+      const toastMsg = document.getElementById('toast-message');
+      toastMsg.textContent = message;
+      toast.classList.remove('hidden');
+      requestAnimationFrame(() => {
+        toast.classList.remove('translate-y-4', 'opacity-0');
+      });
+      clearTimeout(toastTimeout);
+      toastTimeout = setTimeout(() => {
+        toast.classList.add('translate-y-4', 'opacity-0');
+        setTimeout(() => toast.classList.add('hidden'), 300);
+      }, 3200);
+    }
+
+    // One-Click Copy Helper
+    function copyText(text, label) {
+      const tempInput = document.createElement('textarea');
+      tempInput.value = text;
+      tempInput.setAttribute('readonly', '');
+      tempInput.style.position = 'absolute';
+      tempInput.style.left = '-9999px';
+      document.body.appendChild(tempInput);
+      tempInput.select();
+      try {
+        document.execCommand('copy');
+        showToast(`${label} copied: ${text}`);
+      } catch (err) {
+        showToast(`Unable to copy ${label}`);
+      }
+      document.body.removeChild(tempInput);
+    }
+
+    // Hero Mini CLI Simulator
+    function runMiniCli(cmd) {
+      const out = document.getElementById('mini-cli-output');
+      out.classList.remove('hidden');
+      if (cmd === 'bgp') {
+        out.textContent = `BGP router identifier 10.254.1.1, local AS number 65001\nNeighbor        V    AS MsgRcvd MsgSent   Up/Down  State/PfxRcd\n10.254.0.1      4 65000   14820   14815  12d04h            142`;
+      } else if (cmd === 'vlan') {
+        out.textContent = `VLAN Name                             Status    Ports\n10   NOC_MGMT                         active    Gi0/1, Gi0/2\n20   BHARATNET_GPON_RING              active    Gi0/3, Gi0/4\n30   VOICE_INFRA                      active    Gi0/5`;
+      } else if (cmd === 'sla') {
+        out.textContent = `[OK] Optical Ring Links: 160/160 UP | Packet Loss: 0.00% | SLA Compliance: 99.98%`;
+      }
+    }
+
+    // Technical Skills Matrix Data
+    const skillsData = [
+      {
+        category: 'routing',
+        title: 'Routing & Switching',
+        accent: 'cyan',
+        items: [
+          'OSPF', 'BGP', 'EIGRP', 'RIP', 'VLANs', '802.1Q Trunking',
+          'Inter-VLAN Routing (Router-on-a-Stick)', 'Static & Floating Routes',
+          'STP / RSTP', 'PVST', 'PortFast', 'EtherChannel (LACP & PAgP)', 'VTP'
+        ]
+      },
+      {
+        category: 'services',
+        title: 'Network Services',
+        accent: 'emerald',
+        items: [
+          'TCP/IP', 'IPv4 Subnetting', 'VLSM', 'DHCP',
+          'DHCP Relay', 'NAT (Static / Dynamic / PAT)', 'DNS'
+        ]
+      },
+      {
+        category: 'security',
+        title: 'Security & Monitoring',
+        accent: 'cyan',
+        items: [
+          'Standard & Extended ACLs', 'Port Security', 'SSH', 'AAA',
+          'SNMP', 'Syslog', 'SPAN', 'Incident & Fault Management',
+          'SLA Monitoring', 'MOP Execution'
+        ]
+      },
+      {
+        category: 'tools',
+        title: 'Tools & Hardware',
+        accent: 'emerald',
+        items: [
+          'HFCL Carrier-Grade Routers', 'Exicom Devices',
+          'Cisco Routers (1841, 2600, 2800)', 'Cisco Switches (2950, 2960, 3550, 3560)',
+          'EVE-NG', 'GNS3', 'Cisco Packet Tracer', 'Wireshark', 'Ubuntu Linux'
+        ]
+      }
+    ];
+
+    function renderSkills(filter = 'all') {
+      const grid = document.getElementById('skills-grid');
+      grid.innerHTML = '';
+
+      const filtered = filter === 'all'
+        ? skillsData
+        : skillsData.filter(group => group.category === filter);
+
+      grid.className = filter === 'all'
+        ? 'grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5'
+        : 'grid grid-cols-1 gap-5';
+
+      filtered.forEach(group => {
+        const borderClass = group.accent === 'cyan' ? 'hover:border-cyan-500/40' : 'hover:border-emerald-500/40';
+        const badgeColor = group.accent === 'cyan' ? 'text-cyan-400' : 'text-emerald-400';
+        const pillHover = group.accent === 'cyan'
+          ? 'hover:border-cyan-500/50 hover:text-cyan-200'
+          : 'hover:border-emerald-500/50 hover:text-emerald-200';
+
+        const card = document.createElement('div');
+        card.className = `rounded-2xl border border-slate-800 bg-slate-900/70 p-5 transition ${borderClass}`;
+        card.innerHTML = `
+          <div class="flex items-center justify-between border-b border-slate-800/90 pb-3 mb-4">
+            <h3 class="font-bold text-white text-base">${group.title}</h3>
+            <span class="font-mono text-xs ${badgeColor}">${group.items.length}</span>
+          </div>
+          <div class="flex flex-wrap gap-2">
+            ${group.items.map(skill => `
+              <span class="rounded-lg border border-slate-800 bg-slate-950/80 px-2.5 py-1.5 font-mono text-xs text-slate-300 transition ${pillHover}">
+                ${skill}
+              </span>
+            `).join('')}
+          </div>
+        `;
+        grid.appendChild(card);
+      });
+    }
+
+    document.querySelectorAll('.skill-tab').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.skill-tab').forEach(b => {
+          b.classList.remove('active', 'border-cyan-500/50', 'bg-cyan-500/20', 'text-cyan-300', 'font-semibold');
+          b.classList.add('border-slate-800', 'bg-slate-900/90', 'text-slate-400');
+        });
+        btn.classList.add('active', 'border-cyan-500/50', 'bg-cyan-500/20', 'text-cyan-300', 'font-semibold');
+        btn.classList.remove('border-slate-800', 'bg-slate-900/90', 'text-slate-400');
+        renderSkills(btn.dataset.filter);
+      });
+    });
+
+    renderSkills('all');
+
+    // Interactive Project Modal Data
+    const projectDetails = {
+      ospf: {
+        badge: 'Physical Cisco Hardware Lab',
+        title: 'Physical Cisco Home Lab & Multi-Area OSPF High-Availability Topology',
+        desc: 'Constructed on physical Cisco 1841/2600 routers and 2950/2960/3550 switches. Configured 802.1Q trunk links with Router-on-a-Stick for inter-VLAN segmentation, multi-area OSPF (Area 0 backbone + Area 1), and floating static backup routes (AD 115) for deterministic failover. Diagnosed and resolved stuck OSPF EXSTART/EXCHANGE states caused by mismatched interface MTU values.',
+        svg: `
+          <svg viewBox="0 0 600 170" class="w-full max-w-xl h-auto font-mono text-[11px]">
+            <line x1="120" y1="50" x2="300" y2="50" stroke="#06b6d4" stroke-width="2" class="animate-packet" />
+            <line x1="300" y1="50" x2="480" y2="50" stroke="#10b981" stroke-width="2" class="animate-packet" />
+            <line x1="120" y1="50" x2="300" y2="130" stroke="#475569" stroke-width="1.5" stroke-dasharray="4 4" />
+            <line x1="300" y1="130" x2="480" y2="50" stroke="#475569" stroke-width="1.5" stroke-dasharray="4 4" />
+            <rect x="55" y="28" width="130" height="44" rx="8" fill="#0f172a" stroke="#06b6d4" stroke-width="1.5"/>
+            <text x="120" y="48" fill="#e2e8f0" text-anchor="middle" font-weight="bold">R1 (Cisco 1841)</text>
+            <text x="120" y="63" fill="#06b6d4" text-anchor="middle">Area 0 ABR</text>
+
+            <rect x="235" y="28" width="130" height="44" rx="8" fill="#0f172a" stroke="#10b981" stroke-width="1.5"/>
+            <text x="300" y="48" fill="#e2e8f0" text-anchor="middle" font-weight="bold">R2 (Cisco 2600)</text>
+            <text x="300" y="63" fill="#10b981" text-anchor="middle">OSPF Area 0/1</text>
+
+            <rect x="415" y="28" width="130" height="44" rx="8" fill="#0f172a" stroke="#06b6d4" stroke-width="1.5"/>
+            <text x="480" y="48" fill="#e2e8f0" text-anchor="middle" font-weight="bold">SW1 (Cisco 3550)</text>
+            <text x="480" y="63" fill="#06b6d4" text-anchor="middle">802.1Q / VLANs</text>
+
+            <rect x="225" y="110" width="150" height="38" rx="8" fill="#0f172a" stroke="#64748b" stroke-width="1.5"/>
+            <text x="300" y="133" fill="#94a3b8" text-anchor="middle">Floating Static (AD 115)</text>
+          </svg>
+        `,
+        cli: `! Resolve OSPF EXSTART/EXCHANGE MTU Mismatch & Configure Failover\ninterface FastEthernet0/0\n ip address 10.10.12.1 255.255.255.252\n ip mtu 1500\n ip ospf 1 area 0\n!\n! Backup Floating Static Route (Administrative Distance 115 > OSPF 110)\nip route 192.168.20.0 255.255.255.0 10.10.99.2 115\n!\nR1# show ip ospf neighbor\nNeighbor ID     Pri   State           Dead Time   Address         Interface\n2.2.2.2           1   FULL/DR         00:00:34    10.10.12.2      FastEthernet0/0`
+      },
+      eveng: {
+        badge: 'EVE-NG Virtualization',
+        title: 'Multi-Domain Virtual Enterprise Lab (EVE-NG)',
+        desc: 'Designed a full-stack enterprise NOC simulation environment inside EVE-NG. Integrated core L3 routers, L2/L3 switches, perimeter firewalls, Ubuntu Linux servers, IP CCTV/NVR traffic flows, and REST API endpoints to practice packet capture (Wireshark), Syslog/SNMP alerting, and end-to-end SLA triage.',
+        svg: `
+          <svg viewBox="0 0 600 170" class="w-full max-w-xl h-auto font-mono text-[11px]">
+            <line x1="115" y1="85" x2="255" y2="85" stroke="#10b981" stroke-width="2" class="animate-packet" />
+            <line x1="345" y1="85" x2="475" y2="45" stroke="#06b6d4" stroke-width="2" class="animate-packet" />
+            <line x1="345" y1="85" x2="475" y2="125" stroke="#06b6d4" stroke-width="2" class="animate-packet" />
+
+            <rect x="35" y="60" width="110" height="50" rx="8" fill="#0f172a" stroke="#10b981" stroke-width="1.5"/>
+            <text x="90" y="82" fill="#e2e8f0" text-anchor="middle" font-weight="bold">Core Firewall</text>
+            <text x="90" y="98" fill="#10b981" text-anchor="middle">NAT / Zones</text>
+
+            <rect x="235" y="60" width="130" height="50" rx="8" fill="#0f172a" stroke="#06b6d4" stroke-width="1.5"/>
+            <text x="300" y="82" fill="#e2e8f0" text-anchor="middle" font-weight="bold">Multilayer SW</text>
+            <text x="300" y="98" fill="#06b6d4" text-anchor="middle">SVI / SNMP / SPAN</text>
+
+            <rect x="445" y="22" width="125" height="44" rx="8" fill="#0f172a" stroke="#10b981" stroke-width="1.5"/>
+            <text x="507" y="42" fill="#e2e8f0" text-anchor="middle" font-weight="bold">Ubuntu NOC</text>
+            <text x="507" y="57" fill="#10b981" text-anchor="middle">Syslog / API</text>
+
+            <rect x="445" y="104" width="125" height="44" rx="8" fill="#0f172a" stroke="#06b6d4" stroke-width="1.5"/>
+            <text x="507" y="124" fill="#e2e8f0" text-anchor="middle" font-weight="bold">CCTV / NVR</text>
+            <text x="507" y="139" fill="#06b6d4" text-anchor="middle">VLAN 40 Stream</text>
+          </svg>
+        `,
+        cli: `! Enable SNMP & Syslog Telemetry to Ubuntu NOC Server\nsnmp-server community BBNL_NOC_RO RO\nsnmp-server location Gurugram-Lab-Rack01\nlogging host 10.10.50.10\nlogging trap informational\n!\n! Configure SPAN Port for Wireshark Packet Analysis\nmonitor session 1 source interface Gi0/1 both\nmonitor session 1 destination interface Gi0/24`
+      },
+      security: {
+        badge: 'Security & Hardening',
+        title: 'Enterprise Network Security Hardening Lab',
+        desc: 'Hardened enterprise routers and access switches against unauthorized access. Enforced encrypted SSHv2-only VTY management, local/RADIUS AAA authentication, dynamic MAC address limiting with Port Security (shutdown/restrict), and granular Extended ACLs.',
+        svg: `
+          <svg viewBox="0 0 600 160" class="w-full max-w-xl h-auto font-mono text-[11px]">
+            <line x1="150" y1="80" x2="265" y2="80" stroke="#06b6d4" stroke-width="2" class="animate-packet" />
+            <line x1="365" y1="80" x2="465" y2="80" stroke="#10b981" stroke-width="2" class="animate-packet" />
+
+            <rect x="30" y="55" width="130" height="50" rx="8" fill="#0f172a" stroke="#06b6d4" stroke-width="1.5"/>
+            <text x="95" y="77" fill="#e2e8f0" text-anchor="middle" font-weight="bold">Admin NOC PC</text>
+            <text x="95" y="93" fill="#06b6d4" text-anchor="middle">SSHv2 + ACL 10</text>
+
+            <rect x="245" y="50" width="135" height="60" rx="8" fill="#0f172a" stroke="#10b981" stroke-width="1.5"/>
+            <text x="312" y="75" fill="#e2e8f0" text-anchor="middle" font-weight="bold">Hardened Switch</text>
+            <text x="312" y="92" fill="#10b981" text-anchor="middle">AAA + Port-Security</text>
+
+            <rect x="445" y="55" width="125" height="50" rx="8" fill="#0f172a" stroke="#06b6d4" stroke-width="1.5"/>
+            <text x="507" y="77" fill="#e2e8f0" text-anchor="middle" font-weight="bold">Access Hosts</text>
+            <text x="507" y="93" fill="#06b6d4" text-anchor="middle">Sticky MAC Max 1</text>
+          </svg>
+        `,
+        cli: `! Enforce SSHv2, AAA & Management VTY ACL\naaa new-model\naaa authentication login default local\nip ssh version 2\naccess-list 10 permit 10.10.10.0 0.0.0.255\nline vty 0 4\n access-class 10 in\n transport input ssh\n!\n! Switchport L2 Port-Security\ninterface FastEthernet0/5\n switchport mode access\n switchport port-security\n switchport port-security maximum 1\n switchport port-security mac-address sticky\n switchport port-security violation restrict`
+      }
+    };
+
+    function openProjectModal(key) {
+      const data = projectDetails[key];
+      if (!data) return;
+      document.getElementById('modal-badge').textContent = data.badge;
+      document.getElementById('modal-title').textContent = data.title;
+      document.getElementById('modal-desc').textContent = data.desc;
+      document.getElementById('modal-topology').innerHTML = data.svg;
+      document.getElementById('modal-cli').textContent = data.cli;
+
+      document.getElementById('modal-copy-cli').onclick = () => copyText(data.cli, 'CLI snippet');
+
+      const modal = document.getElementById('project-modal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closeProjectModal() {
+      const modal = document.getElementById('project-modal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    document.getElementById('project-modal').addEventListener('click', (e) => {
+      if (e.target.id === 'project-modal') closeProjectModal();
+    });
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') closeProjectModal();
+    });
+
+    // Contact Form: Direct Email (mailto) Delivery to Prashant
+    document.getElementById('contact-form').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const name = document.getElementById('sender-name').value.trim();
+      const email = document.getElementById('sender-email').value.trim();
+      const subject = document.getElementById('sender-subject').value.trim();
+      const message = document.getElementById('sender-message').value.trim();
+
+      const bodyText = `Hello Prashant,\n\nYou received a message from your Network Engineer Portfolio:\n\nName: ${name}\nEmail: ${email}\nRole / Subject: ${subject}\n\nMessage:\n${message}\n`;
+      const mailtoLink = `mailto:prashant15032005@gmail.com?subject=${encodeURIComponent(subject + ' - ' + name)}&body=${encodeURIComponent(bodyText)}`;
+
+      showToast(`Opening email client to send message to prashant15032005@gmail.com...`);
+      window.location.href = mailtoLink;
+    });
+
+    // Contact Form: Direct WhatsApp Delivery to Prashant
+    function sendViaWhatsApp() {
+      const name = document.getElementById('sender-name').value.trim() || 'Recruiter';
+      const email = document.getElementById('sender-email').value.trim() || 'Not provided';
+      const subject = document.getElementById('sender-subject').value.trim() || 'Network Engineer / NOC Opportunity';
+      const message = document.getElementById('sender-message').value.trim();
+
+      if (!message) {
+        showToast('Please enter a message before sending on WhatsApp.');
+        document.getElementById('sender-message').focus();
+        return;
+      }
+
+      const waText = `Hi Prashant, I visited your portfolio.\n*Name:* ${name}\n*Email:* ${email}\n*Role/Subject:* ${subject}\n*Message:* ${message}`;
+      const waUrl = `https://wa.me/917409381475?text=${encodeURIComponent(waText)}`;
+      window.open(waUrl, '_blank', 'noopener,noreferrer');
+    }
+
+    // Scroll Reveal Observer
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+        }
+      });
+    }, { threshold: 0.1 });
+
+    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+  </script>
+</body>
+</html>
